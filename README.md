@@ -7,6 +7,8 @@ Given the time and financial constraints this dashboard provides the following:
 3. Generate line graph of historic sales over time
 4. Provide the option for LLM-generated insights on the historical trends
 
+The demo in shopsight_demo.mov provides a demonstration of the dashboard's functionality and how to navigate it. 
+
 **Note**: The assignment uses the Qwen3-14B model for all LLM generation (product query and insights generation) due to financial constraints preventing me from using GPT or Sonnet models. As a result, because the model is hosted locally, the LLM-generated parts may take extra time to load.
 
 ## Prioritization
